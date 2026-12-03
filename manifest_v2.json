@@ -1,0 +1,52 @@
+{
+  "item": {
+    "id": "com.application.watch.offlinegames",
+    "restype": "quick_app",
+    "name": "离线小游戏",
+    "description": "「小米手环 / 手表 Vela 专属」离线小游戏合集 v2.0 —— 18 款经典耐玩小游戏，一包畅玩！\n\n无需连手机、无需联网，抬腕即玩！专为小米 Vela 设备（小米手环 10 Pro / 9 Pro 等 336×480 屏幕）深度定制打磨，60fps 丝滑手感，全部 18 款游戏均支持本地存档与三档难度调节。\n\n🎮 内置 18 款精选游戏（一游一色专属主题界面）：\n\n街机动作类：\n\n《跳一跳》（3D 立体方块 + 蓄力弹跳）\n\n《合成大西瓜》（真实物理碰撞合成）\n\n《飞扬小鸟》（像素穿管挑战）\n\n《下到第几层》（极速下潜躲避）\n\n《小人过桥》（看准距离搭桥）\n\n《躲避汽车》（左右换道超车）\n\n《打地鼠》（眼疾手快敲地鼠）\n\n经典类：《2048》（顺滑合并数字）\n\n《俄罗斯方块》（经典消行）\n\n《贪吃蛇》（吃果变长）\n\n《色速》（色彩反应力挑战）\n\n《记忆翻牌》（翻牌配对）\n\n棋类与烧脑解谜：《五子棋》（支持人机 AI 对战 + 同屏双人对战）\n\n《井字棋》（人机 + 双人同屏）\n\n《数独》（九宫格填数）\n\n《推箱子》（内置多关卡选关挑战）\n\n《扫雷》（点按排雷 + 长按插旗）\n\n《数字华容道》（1~15 滑块归位）\n\n✨ 核心亮点功能：\n\n真·随时随地存档：全部 18 款游戏均支持自动存档与退出即存，上课、通勤、摸鱼随时退回表盘，下次点「继续存档」无缝接着玩，最高纪录自动保存。\n\n全局三档难度调节：内置「简单 / 普通 / 困难」三档全局难度，18 款游戏的物理节奏、关卡容错与 AI 棋力全部联动适配，新手老手都能找到爽感。\n\n双套质感主题 + 贴心设置：内置「暖米」与「石墨」两套护眼暗色主题；支持震动反馈开关与游戏中屏幕常亮（玩游戏不自动熄屏）。\n\n纯离线永久可用：一机一码激活后永久离线畅玩，不耗流量、后台零驻留。",
+    "preview": [
+      "media/1000007646.png",
+      "media/1000007636.png",
+      "media/1000007643.png",
+      "media/1000007642.png",
+      "media/1000007641.png",
+      "media/1000007640.png",
+      "media/1000007638.png",
+      "media/1000007639.png",
+      "media/1000007637.png"
+    ],
+    "icon": "media/1000005930.png",
+    "cover": "media/1000007654.png",
+    "author": [
+      {
+        "name": "txcn",
+        "bindABAccount": true
+      }
+    ]
+  },
+  "links": [
+    {
+      "title": "购买链接",
+      "url": "https://afdian.com/item/df27fa1cee5f11f1856252540025c377",
+      "icon": "paypal-logo"
+    },
+    {
+      "title": "激活游戏",
+      "url": "https://txcn.asia/jihuo/",
+      "icon": "globe"
+    }
+  ],
+  "downloads": {
+    "xmb9p": {
+      "version": "2.0",
+      "file_name": "downloads/com.application.watch.offlinegames.release.2.0.rpk",
+      "versionCode": 1
+    },
+    "xmb10p": {
+      "version": "2.0",
+      "file_name": "downloads/com.application.watch.offlinegames.release.2.0.rpk",
+      "versionCode": 1
+    }
+  },
+  "ext": {}
+}
