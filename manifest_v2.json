@@ -3,7 +3,7 @@
     "id": "com.application.watch.offlinegames",
     "restype": "quick_app",
     "name": "离线小游戏",
-    "description": "离线小游戏 v2.2—— 手腕上的 38 合 1 离线游戏合集\n\n不用连网、抬腕就能玩。专为小米手环 Pro 与红米手表（兼容 Vela 4.0 / 5.0）打造，单安装包自适应双屏比例，内置 38 款独立小游戏，覆盖棋类博弈、益智解谜、街机动作与反应挑战四大类型，通勤、排队、课间随时开一局。\n\n核心亮点\n\n38款经典全收录，完全离线畅玩\n\n棋类对弈（8 款，全支持人机 / 同屏双人）：中国象棋、国际象棋、陆战军棋（暗棋 / 翻棋 / 明棋三模式）、斗兽棋、五子棋、黑白棋、四子棋、井字棋。大棋盘支持流畅拖拽平移，中国象棋与国际象棋配备「被将军」顶部红色警示与立体写实棋子，支持在游戏菜单页直接切换简单 / 普通 / 困难三档 AI 难度。\n\n闯关解谜（6 款统一选关系统）：推箱子（45 关）、见缝插针（15 关）、打砖块（12 关独立砖阵）、飞机大战（10 关击落挑战）、一笔画（10 关）、汉诺塔（8 关），通关自动解锁并记录每关最佳成绩。\n\n益智烧脑（8 款）：2048、数独、扫雷、数字华容道、俄罗斯方块、算术速算、记忆翻牌、翻灯解密。\n\n街机与反应（16 款）：合成大西瓜、贪吃蛇、打地鼠、跳一跳、小人过桥、飞扬小鸟、下到第几层、躲避汽车、消消乐、泡泡龙、别踩白块、接水果、色速（6 色极速辨色）、记忆音阶、羊了个羊、斗地主\n\n随时暂停，自动存档秒续\n\n切出应用或退出页面自动保存当前对局进度，再次进入一键续玩；独立「存档列表」默认只展示已有存档并按时间倒序排列，秒开不卡顿。\n\n专攻手腕小屏手感与流畅度\n\n支持单列卡片 / 双列网格两种首页布局与多套主题配色；针对低功耗穿戴硬件深度优化渲染与物理帧率，大棋盘拖放、合成大西瓜、见缝插针等高频场景均保持跟手顺滑。",
+    "description": "离线小游戏 v2.2.2—— 手腕上的 38 合 1 离线游戏合集\n\n不用连网、抬腕就能玩。专为小米手环 Pro 与红米手表（兼容 Vela 4.0 / 5.0）打造，单安装包自适应双屏比例，内置 38 款独立小游戏，覆盖棋类博弈、益智解谜、街机动作与反应挑战四大类型，通勤、排队、课间随时开一局。\n\n核心亮点\n\n38款经典全收录，完全离线畅玩\n\n棋类对弈（8 款，全支持人机 / 同屏双人）：中国象棋、国际象棋、陆战军棋（暗棋 / 翻棋 / 明棋三模式）、斗兽棋、五子棋、黑白棋、四子棋、井字棋。大棋盘支持流畅拖拽平移，中国象棋与国际象棋配备「被将军」顶部红色警示与立体写实棋子，支持在游戏菜单页直接切换简单 / 普通 / 困难三档 AI 难度。\n\n闯关解谜（6 款统一选关系统）：推箱子（45 关）、见缝插针（15 关）、打砖块（12 关独立砖阵）、飞机大战（10 关击落挑战）、一笔画（10 关）、汉诺塔（8 关），通关自动解锁并记录每关最佳成绩。\n\n益智烧脑（8 款）：2048、数独、扫雷、数字华容道、俄罗斯方块、算术速算、记忆翻牌、翻灯解密。\n\n街机与反应（16 款）：合成大西瓜、贪吃蛇、打地鼠、跳一跳、小人过桥、飞扬小鸟、下到第几层、躲避汽车、消消乐、泡泡龙、别踩白块、接水果、色速（6 色极速辨色）、记忆音阶、羊了个羊、斗地主\n\n随时暂停，自动存档秒续\n\n切出应用或退出页面自动保存当前对局进度，再次进入一键续玩；独立「存档列表」默认只展示已有存档并按时间倒序排列，秒开不卡顿。\n\n专攻手腕小屏手感与流畅度\n\n支持单列卡片 / 双列网格两种首页布局与多套主题配色；针对低功耗穿戴硬件深度优化渲染与物理帧率，大棋盘拖放、合成大西瓜、见缝插针等高频场景均保持跟手顺滑。",
     "preview": [
       "media/1000007737.png",
       "media/1000007643.png",
@@ -40,29 +40,29 @@
   ],
   "downloads": {
     "xmb10p": {
-      "version": "2.2",
-      "file_name": "downloads/com.application.watch.offlinegames.release.2.2.rpk",
-      "versionCode": 3
+      "version": "2.2.2",
+      "file_name": "downloads/com.application.watch.offlinegames.release.2.2.2.rpk",
+      "versionCode": 5
     },
     "xmrw5": {
-      "version": "2.2",
-      "file_name": "downloads/com.application.watch.offlinegames.release.2.2.rpk",
-      "versionCode": 3
+      "version": "2.2.2",
+      "file_name": "downloads/com.application.watch.offlinegames.release.2.2.2.rpk",
+      "versionCode": 5
     },
     "xmrw6": {
-      "version": "2.2",
-      "file_name": "downloads/com.application.watch.offlinegames.release.2.2.rpk",
-      "versionCode": 3
+      "version": "2.2.2",
+      "file_name": "downloads/com.application.watch.offlinegames.release.2.2.2.rpk",
+      "versionCode": 5
     },
     "xmrw5xring": {
-      "version": "2.2",
-      "file_name": "downloads/com.application.watch.offlinegames.release.2.2.rpk",
-      "versionCode": 3
+      "version": "2.2.2",
+      "file_name": "downloads/com.application.watch.offlinegames.release.2.2.2.rpk",
+      "versionCode": 5
     },
     "xmb9p": {
-      "version": "2.2",
-      "file_name": "downloads/com.application.watch.offlinegames.release.2.2.rpk",
-      "versionCode": 3
+      "version": "2.2.2",
+      "file_name": "downloads/com.application.watch.offlinegames.release.2.2.2.rpk",
+      "versionCode": 5
     }
   },
   "ext": {}
