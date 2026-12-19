@@ -3,7 +3,7 @@
     "id": "com.application.watch.offlinegames",
     "restype": "quick_app",
     "name": "离线小游戏",
-    "description": "离线小游戏 v2.2.2—— 手腕上的 38 合 1 离线游戏合集\n\n不用连网、抬腕就能玩。专为小米手环 Pro 与红米手表（兼容 Vela 4.0 / 5.0）打造，单安装包自适应双屏比例，内置 38 款独立小游戏，覆盖棋类博弈、益智解谜、街机动作与反应挑战四大类型，通勤、排队、课间随时开一局。\n\n核心亮点\n\n38款经典全收录，完全离线畅玩\n\n棋类对弈（8 款，全支持人机 / 同屏双人）：中国象棋、国际象棋、陆战军棋（暗棋 / 翻棋 / 明棋三模式）、斗兽棋、五子棋、黑白棋、四子棋、井字棋。大棋盘支持流畅拖拽平移，中国象棋与国际象棋配备「被将军」顶部红色警示与立体写实棋子，支持在游戏菜单页直接切换简单 / 普通 / 困难三档 AI 难度。\n\n闯关解谜（6 款统一选关系统）：推箱子（45 关）、见缝插针（15 关）、打砖块（12 关独立砖阵）、飞机大战（10 关击落挑战）、一笔画（10 关）、汉诺塔（8 关），通关自动解锁并记录每关最佳成绩。\n\n益智烧脑（8 款）：2048、数独、扫雷、数字华容道、俄罗斯方块、算术速算、记忆翻牌、翻灯解密。\n\n街机与反应（16 款）：合成大西瓜、贪吃蛇、打地鼠、跳一跳、小人过桥、飞扬小鸟、下到第几层、躲避汽车、消消乐、泡泡龙、别踩白块、接水果、色速（6 色极速辨色）、记忆音阶、羊了个羊、斗地主\n\n随时暂停，自动存档秒续\n\n切出应用或退出页面自动保存当前对局进度，再次进入一键续玩；独立「存档列表」默认只展示已有存档并按时间倒序排列，秒开不卡顿。\n\n专攻手腕小屏手感与流畅度\n\n支持单列卡片 / 双列网格两种首页布局与多套主题配色；针对低功耗穿戴硬件深度优化渲染与物理帧率，大棋盘拖放、合成大西瓜、见缝插针等高频场景均保持跟手顺滑。",
+    "description": "离线小游戏 v2.2.4—— 手腕上的 51 合 1 离线游戏合集\n\n不用连网、抬腕就能玩。专为小米手环 Pro 系列与红米手表系列（兼容 Vela 4.0 / 5.0，不含小米手环 8 Pro 及红米手表 4）打造，单安装包自适应双屏比例，内置 51 款独立小游戏，覆盖棋类博弈、闯关解谜、益智烧脑、街机反应、聚会桌游与卡牌挑战六大类型，通勤、排队、课间、聚会随时开一局。\n\n核心亮点\n\n51 款经典与新作全收录，完全离线畅玩\n\n棋类对弈（8 款，全支持人机 / 同屏双人）：中国象棋、国际象棋、陆战军棋（暗棋 / 翻棋 / 明棋三模式）、斗兽棋、五子棋、黑白棋、四子棋、井字棋。大棋盘支持流畅拖拽平移，中国象棋与国际象棋配备「被将军」顶部红色警示与立体写实棋子，支持在游戏菜单页直接切换简单 / 普通 / 困难三档 AI 难度。\n\n闯关解谜（6 款统一选关系统）：推箱子（45 关）、见缝插针（15 关）、打砖块（12 关独立砖阵）、飞机大战（10 关击落挑战，已全面优化 Vela 5.0 帧率与弹道流畅度）、一笔画（10 关）、汉诺塔（8 关），通关自动解锁并记录每关最佳成绩。\n\n益智烧脑（8 款）：2048（支持继续合成至 131072）、数独、扫雷、数字华容道、俄罗斯方块、算术速算、记忆翻牌、翻灯解密。\n\n街机与反应（18 款）：合成大西瓜、贪吃蛇、打地鼠、跳一跳（已修复长按判负、蓄力卡顿与落点偏移）、小人过桥（全新重绘 UI）、飞扬小鸟、下到第几层（全新重绘 UI）、躲避汽车、消消乐、泡泡龙、别踩白块、接水果、切水果（经典 / 禅宗 60 秒双模式）、乒乓球（11 分赛制 / 无尽对拉）、进击小人（二段跳 + 踩怪跑酷）、色速（6 色极速辨色）、记忆音阶、羊了个羊（修复渲染异常与道具交互）。\n\n聚会桌游（6 款，传屏即玩）：海龟汤（20 道原创清汤推理，分步看提示与真相）、谁是卧底（3~8 人传屏拆封看词与投票）、狼人杀（4~9 人发牌与上帝控场，支持昼夜切换）、真心话（52 道原创真心话 / 大冒险 + 随机点名）、数字炸弹（1~8 人区间排雷）、摇骰子（1~6 颗自选，支持盖盅与按住偷看）。\n\n卡牌与趣味挑战（5 款，纯积分娱乐）：斗地主（手牌支持横向滑动查看）、21点扑克、排雷寻宝、火箭逃顶、比大小（含余牌分布概率条）。所有新作均采用独立题材全屏场景图与定制实体质感界面，拒绝千篇一律的模板风。\n\n随时暂停，自动存档秒续\n\n切出应用或退出页面自动保存当前对局进度，再次进入一键续玩；独立「存档列表」默认只展示已有存档并按时间倒序排列，秒开不卡顿。\n\n专攻手腕小屏手感与流畅度\n\n支持单列卡片 / 双列网格两种首页布局与多套主题配色；针对低功耗穿戴硬件深度优化渲染与物理帧率，大棋盘拖放、合成大西瓜、跳一跳、飞机大战、切水果、乒乓球、进击小人等高频场景在 Vela 4.0 / 5.0 双系统下均跟手顺滑。\n\n请在购买前请查看服务条例。\n购买则代表你同意我们的服务条例。",
     "preview": [
       "media/1000007737.png",
       "media/1000007643.png",
@@ -36,33 +36,38 @@
       "title": "激活游戏",
       "url": "https://txcn.asia/jihuo/",
       "icon": "globe"
+    },
+    {
+      "title": "服务协议",
+      "url": "https://txcn.asia/terms",
+      "icon": "wechat-logo"
     }
   ],
   "downloads": {
     "xmb10p": {
-      "version": "2.2.2",
-      "file_name": "downloads/com.application.watch.offlinegames.release.2.2.2.rpk",
-      "versionCode": 5
+      "version": "2.2.4",
+      "file_name": "downloads/com.application.watch.offlinegames.release.2.2.4.rpk",
+      "versionCode": 7
     },
     "xmrw5": {
-      "version": "2.2.2",
-      "file_name": "downloads/com.application.watch.offlinegames.release.2.2.2.rpk",
-      "versionCode": 5
+      "version": "2.2.4",
+      "file_name": "downloads/com.application.watch.offlinegames.release.2.2.4.rpk",
+      "versionCode": 7
     },
     "xmrw6": {
-      "version": "2.2.2",
-      "file_name": "downloads/com.application.watch.offlinegames.release.2.2.2.rpk",
-      "versionCode": 5
+      "version": "2.2.4",
+      "file_name": "downloads/com.application.watch.offlinegames.release.2.2.4.rpk",
+      "versionCode": 7
     },
     "xmrw5xring": {
-      "version": "2.2.2",
-      "file_name": "downloads/com.application.watch.offlinegames.release.2.2.2.rpk",
-      "versionCode": 5
+      "version": "2.2.4",
+      "file_name": "downloads/com.application.watch.offlinegames.release.2.2.4.rpk",
+      "versionCode": 7
     },
     "xmb9p": {
-      "version": "2.2.2",
-      "file_name": "downloads/com.application.watch.offlinegames.release.2.2.2.rpk",
-      "versionCode": 5
+      "version": "2.2.4",
+      "file_name": "downloads/com.application.watch.offlinegames.release.2.2.4.rpk",
+      "versionCode": 7
     }
   },
   "ext": {}
